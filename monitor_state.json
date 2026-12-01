@@ -45,7 +45,8 @@
     "grand theft auto vi pre load now",
     "grand theft auto vi now available",
     "grand theft auto vi the album now available",
-    "grand theft auto vi the album deluxe edition"
+    "grand theft auto vi the album deluxe edition",
+    "celebrate the holiday season with a merry call to arms in red dead online"
   ],
   "bootstrapped": true,
   "delivery_failures": 0,
@@ -59,6 +60,10 @@
     {
       "body": "ROCKSTAR OP X\n\n1 nieuwe post op X\nX / @RockstarGames\n\nhttps://x.com/RockstarGames",
       "ts": 1796137274.735893
+    },
+    {
+      "body": "ROCKSTAR NIEUWS\n\nCelebrate the Holiday Season with A Merry Call to Arms in Red Dead Online\nTags: Red Dead Online\nRockstar Newswire \u00b7 December 1, 2026\n\nhttps://www.rockstargames.com/newswire/article/9k2o48o43ao341/celebrate-the-holiday-season-with-a-merry-call-to-arms-in-red-dead-onl",
+      "ts": 1796137976.099437
     }
   ],
   "reviewed_outlets": [
@@ -96,6 +101,7 @@
     "newswire:9k2a49ook82o57",
     "newswire:9k2kaa1o3297k9",
     "newswire:9k2kok31k3a8k9",
+    "newswire:9k2o48o43ao341",
     "newswire:ak4395a99k534o",
     "newswire:ak43aoa18a19o2",
     "newswire:ak4k33327a9k99",
