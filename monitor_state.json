@@ -57,12 +57,35 @@
     "vice beach tennis set",
     "keep vice nice canvas tote",
     "vice city narcos mini basketball hoop",
-    "macca and friends mug"
+    "macca and friends mug",
+    "i heart vc tee",
+    "vice beach tee",
+    "i heart vc baseball bat",
+    "tonal black grand theft auto vi baby logo tee",
+    "vice city manatees football",
+    "vice beach hoodie",
+    "vice city gradient tee",
+    "vice city golden bear varsity jacket",
+    "i heart vc keychain",
+    "vice city varsity tee",
+    "tonal black grand theft auto vi logo tee",
+    "vice city varsity hoodie",
+    "vice city manatees starter jacket",
+    "i heart vice city bumper sticker",
+    "chunkee the manatee shirt",
+    "vice city manatees cropped football jersey",
+    "i heart vc shotglass",
+    "vice city manatees football jersey",
+    "womens baddie tee",
+    "vice beach manatee keychain",
+    "grand theft auto vi winmau dartboard set",
+    "vice city manatees plushie",
+    "vice city manatees snapback hat"
   ],
   "bootstrapped": true,
   "delivery_failures": 0,
   "last_pending_warning": 1796296564.111208,
-  "pending_retry_at": 1796317305.829248,
+  "pending_retry_at": 1796317685.4267871,
   "pending_whatsapp": [
     {
       "body": "ROCKSTAR OP X\n\n1 nieuwe post op X\nX / @RockstarGames\n\nhttps://x.com/RockstarGames",
@@ -123,6 +146,38 @@
     {
       "body": "NIEUW IN DE ROCKSTAR STORE\n\nMacca And Friends Mug\nRockstar Store\n\nhttps://store.rockstargames.com/merchandise/buy-macca-and-friends-mug",
       "ts": 1796317305.8290691
+    },
+    {
+      "body": "GTA VI \u2014 NIEUW IN DE ROCKSTAR STORE\n\nTonal Black Grand Theft Auto VI Baby Logo Tee\nRockstar Store\n\nhttps://store.rockstargames.com/merchandise/buy-tonal-black-grand-theft-auto-vi-baby-logo-tee",
+      "ts": 1796317637.704309
+    },
+    {
+      "body": "GTA VI \u2014 NIEUW IN DE ROCKSTAR STORE\n\nTonal Black Grand Theft Auto VI Logo Tee\nRockstar Store\n\nhttps://store.rockstargames.com/merchandise/buy-tonal-black-grand-theft-auto-vi-logo-tee",
+      "ts": 1796317644.571674
+    },
+    {
+      "body": "GTA VI \u2014 NIEUW IN DE ROCKSTAR STORE\n\nGrand Theft Auto VI Winmau Dartboard Set\nRockstar Store\n\nhttps://store.rockstargames.com/merchandise/buy-grand-theft-auto-vi-winmau-dartboard-set",
+      "ts": 1796317651.544708
+    },
+    {
+      "body": "NIEUW IN DE ROCKSTAR STORE\n\nI Heart Vc Tee\nRockstar Store\n\nhttps://store.rockstargames.com/merchandise/buy-i-heart-vc-tee",
+      "ts": 1796317658.156946
+    },
+    {
+      "body": "NIEUW IN DE ROCKSTAR STORE\n\nVice Beach Tee\nRockstar Store\n\nhttps://store.rockstargames.com/merchandise/buy-vice-beach-tee",
+      "ts": 1796317664.963926
+    },
+    {
+      "body": "NIEUW IN DE ROCKSTAR STORE\n\nI Heart Vc Baseball Bat\nRockstar Store\n\nhttps://store.rockstargames.com/merchandise/buy-i-heart-vc-baseball-bat",
+      "ts": 1796317671.6974661
+    },
+    {
+      "body": "NIEUW IN DE ROCKSTAR STORE\n\nVice City Manatees Football\nRockstar Store\n\nhttps://store.rockstargames.com/merchandise/buy-vice-city-manatees-football",
+      "ts": 1796317678.617971
+    },
+    {
+      "body": "NIEUW IN DE ROCKSTAR STORE\n\nVice Beach Hoodie\nRockstar Store\n\nhttps://store.rockstargames.com/merchandise/buy-vice-beach-hoodie",
+      "ts": 1796317685.4265752
     }
   ],
   "reviewed_outlets": [
@@ -206,6 +261,7 @@
     "store-merchandise/buy-bully-logo-tee",
     "store-merchandise/buy-bully-screenshot-tee",
     "store-merchandise/buy-chop-leash-and-collar-largemedium",
+    "store-merchandise/buy-chunkee-the-manatee-shirt",
     "store-merchandise/buy-cnt-tee",
     "store-merchandise/buy-degenatron-tee",
     "store-merchandise/buy-double-sided-leonida-map-and-cover-art-poster",
@@ -232,6 +288,7 @@
     "store-merchandise/buy-grand-theft-auto-vi-keychain",
     "store-merchandise/buy-grand-theft-auto-vi-vice-city-money-clip",
     "store-merchandise/buy-grand-theft-auto-vi-vice-city-zippo-lighter",
+    "store-merchandise/buy-grand-theft-auto-vi-winmau-dartboard-set",
     "store-merchandise/buy-grand-theft-auto-vice-city-screenshot-tee",
     "store-merchandise/buy-grey-merryweather-security-tee",
     "store-merchandise/buy-grotti-polo",
@@ -248,6 +305,11 @@
     "store-merchandise/buy-gtav-hoodie",
     "store-merchandise/buy-gtav-trevor-philips-industries-tee",
     "store-merchandise/buy-gtav-white-los-santos-tee",
+    "store-merchandise/buy-i-heart-vc-baseball-bat",
+    "store-merchandise/buy-i-heart-vc-keychain",
+    "store-merchandise/buy-i-heart-vc-shotglass",
+    "store-merchandise/buy-i-heart-vc-tee",
+    "store-merchandise/buy-i-heart-vice-city-bumper-sticker",
     "store-merchandise/buy-i-heart-zombies-tee",
     "store-merchandise/buy-ifruit-mouse-pad",
     "store-merchandise/buy-keep-vice-nice-canvas-tote",
@@ -351,15 +413,31 @@
     "store-merchandise/buy-the-ballad-of-gay-tony-hercules-tee",
     "store-merchandise/buy-the-ballad-of-gay-tony-tee-black",
     "store-merchandise/buy-the-ballad-of-gay-tony-tee-white",
+    "store-merchandise/buy-tonal-black-grand-theft-auto-vi-baby-logo-tee",
+    "store-merchandise/buy-tonal-black-grand-theft-auto-vi-logo-tee",
     "store-merchandise/buy-undead-nightmare-tee",
+    "store-merchandise/buy-vice-beach-hoodie",
+    "store-merchandise/buy-vice-beach-manatee-keychain",
+    "store-merchandise/buy-vice-beach-tee",
     "store-merchandise/buy-vice-beach-tennis-set",
     "store-merchandise/buy-vice-candle",
+    "store-merchandise/buy-vice-city-golden-bear-varsity-jacket",
+    "store-merchandise/buy-vice-city-gradient-tee",
+    "store-merchandise/buy-vice-city-manatees-cropped-football-jersey",
+    "store-merchandise/buy-vice-city-manatees-football",
+    "store-merchandise/buy-vice-city-manatees-football-jersey",
+    "store-merchandise/buy-vice-city-manatees-plushie",
+    "store-merchandise/buy-vice-city-manatees-snapback-hat",
+    "store-merchandise/buy-vice-city-manatees-starter-jacket",
     "store-merchandise/buy-vice-city-narcos-mini-basketball-hoop",
+    "store-merchandise/buy-vice-city-varsity-hoodie",
+    "store-merchandise/buy-vice-city-varsity-tee",
     "store-merchandise/buy-vintage-rockstar-logo-tee",
     "store-merchandise/buy-white-grand-theft-auto-vi-macca-the-gator-tee",
     "store-merchandise/buy-white-los-santos-lifeguard-tee",
     "store-merchandise/buy-white-on-red-red-dead-redemption-2-logo-tee",
     "store-merchandise/buy-white-rockstar-camo-tee",
+    "store-merchandise/buy-womens-baddie-tee",
     "store-merchandise/buy-yellow-los-santos-lifeguard-tee",
     "store-merchandise/gtavi-goodtime-state-vice-city-collection",
     "ttwo:0df7a9485beeed3d",
