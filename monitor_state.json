@@ -46,12 +46,14 @@
     "grand theft auto vi now available",
     "grand theft auto vi the album now available",
     "grand theft auto vi the album deluxe edition",
-    "celebrate the holiday season with a merry call to arms in red dead online"
+    "celebrate the holiday season with a merry call to arms in red dead online",
+    "grand theft auto vi shatters entertainment box office records with 3 79 billion in day one retail sales",
+    "rockstar games announces grand theft auto vi now available"
   ],
   "bootstrapped": true,
   "delivery_failures": 0,
   "last_pending_warning": 1796253059.4024918,
-  "pending_retry_at": 1796268984.7666821,
+  "pending_retry_at": 1796269317.098046,
   "pending_whatsapp": [
     {
       "body": "ROCKSTAR OP X\n\n1 nieuwe post op X\nX / @RockstarGames\n\nhttps://x.com/RockstarGames",
@@ -64,6 +66,14 @@
     {
       "body": "ROCKSTAR NIEUWS\n\nCelebrate the Holiday Season with A Merry Call to Arms in Red Dead Online\nTags: Red Dead Online\nRockstar Newswire \u00b7 December 1, 2026\n\nhttps://www.rockstargames.com/newswire/article/9k2o48o43ao341/celebrate-the-holiday-season-with-a-merry-call-to-arms-in-red-dead-onl",
       "ts": 1796137976.099437
+    },
+    {
+      "body": "GTA VI \u2014 OFFICIEEL VAN ROCKSTAR\n\nGrand Theft Auto VI Shatters Entertainment Box Office Records with $3.79 Billion in Day One Retail Sales\nTake-Two IR \u00b7 Fri, 20 Nov 2026\n\nhttps://ir.take2games.com/news-releases/news-release-details/grand-theft-auto-vi-shatters-entertainment-box-office-records",
+      "ts": 1796269310.318561
+    },
+    {
+      "body": "GTA VI \u2014 OFFICIEEL VAN ROCKSTAR\n\nRockstar Games Announces Grand Theft Auto VI Now Available\nTake-Two IR \u00b7 Thu, 19 Nov 2026\n\nhttps://ir.take2games.com/news-releases/news-release-details/rockstar-games-announces-grand-theft-auto-vi-now-available",
+      "ts": 1796269317.097845
     }
   ],
   "reviewed_outlets": [
@@ -302,11 +312,13 @@
     "ttwo:7c621f75fd48e1e1",
     "ttwo:844af9fe39e79c95",
     "ttwo:84bc1686a06e4318",
+    "ttwo:8d766f9e1af21ab2",
     "ttwo:963df865d91ae3bf",
     "ttwo:967119a18a39717e",
     "ttwo:9d61e6696d985b2a",
     "ttwo:9f6bc0d5deb81bf4",
     "ttwo:a038da062ea3de9a",
+    "ttwo:b1551bb29833b067",
     "ttwo:c5911084820ed5c9",
     "ttwo:e2630bf7c15fb819",
     "yt:06e6e4c37d7aa9ae",
