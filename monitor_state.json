@@ -48,7 +48,8 @@
     "grand theft auto vi the album deluxe edition",
     "celebrate the holiday season with a merry call to arms in red dead online",
     "grand theft auto vi shatters entertainment box office records with 3 79 billion in day one retail sales",
-    "rockstar games announces grand theft auto vi now available"
+    "rockstar games announces grand theft auto vi now available",
+    "enjoy the holidays in gta online with a free maibatsu monstrociti"
   ],
   "bootstrapped": true,
   "delivery_failures": 0,
@@ -74,6 +75,10 @@
     {
       "body": "GTA VI \u2014 OFFICIEEL VAN ROCKSTAR\n\nRockstar Games Announces Grand Theft Auto VI Now Available\nTake-Two IR \u00b7 Thu, 19 Nov 2026\n\nhttps://ir.take2games.com/news-releases/news-release-details/rockstar-games-announces-grand-theft-auto-vi-now-available",
       "ts": 1796269317.097845
+    },
+    {
+      "body": "ROCKSTAR NIEUWS\n\nEnjoy the Holidays in GTA Online with a Free Maibatsu MonstroCiti\nTags: GTA Online\nRockstar Newswire \u00b7 December 3, 2026\n\nhttps://www.rockstargames.com/newswire/article/5175ak3855oa57/enjoy-the-holidays-in-gta-online-with-a-free-maibatsu-monstrociti",
+      "ts": 1796310005.223546
     }
   ],
   "reviewed_outlets": [
@@ -101,6 +106,7 @@
     "newswire:4k17a844oakk5o",
     "newswire:4k1k9k1581aa43",
     "newswire:517572321a549a",
+    "newswire:5175ak3855oa57",
     "newswire:75935kk3574223",
     "newswire:759875393o5253",
     "newswire:7599a881942544",
