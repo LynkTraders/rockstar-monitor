@@ -49,12 +49,20 @@
     "celebrate the holiday season with a merry call to arms in red dead online",
     "grand theft auto vi shatters entertainment box office records with 3 79 billion in day one retail sales",
     "rockstar games announces grand theft auto vi now available",
-    "enjoy the holidays in gta online with a free maibatsu monstrociti"
+    "enjoy the holidays in gta online with a free maibatsu monstrociti",
+    "local legends logos enamel pin set",
+    "macca and friends magnet set",
+    "black and pink vice city basketball",
+    "double sided leonida map and cover art poster",
+    "vice beach tennis set",
+    "keep vice nice canvas tote",
+    "vice city narcos mini basketball hoop",
+    "macca and friends mug"
   ],
   "bootstrapped": true,
   "delivery_failures": 0,
   "last_pending_warning": 1796296564.111208,
-  "pending_retry_at": 1796316940.1255739,
+  "pending_retry_at": 1796317305.829248,
   "pending_whatsapp": [
     {
       "body": "ROCKSTAR OP X\n\n1 nieuwe post op X\nX / @RockstarGames\n\nhttps://x.com/RockstarGames",
@@ -83,6 +91,38 @@
     {
       "body": "ROCKSTAR OP X\n\n1 nieuwe post op X\nX / @RockstarGames\n\nhttps://x.com/RockstarGames",
       "ts": 1796310192.66804
+    },
+    {
+      "body": "NIEUW IN DE ROCKSTAR STORE\n\nLocal Legends Logos Enamel Pin Set\nRockstar Store\n\nhttps://store.rockstargames.com/merchandise/buy-local-legends-logos-enamel-pin-set",
+      "ts": 1796317257.912426
+    },
+    {
+      "body": "NIEUW IN DE ROCKSTAR STORE\n\nMacca And Friends Magnet Set\nRockstar Store\n\nhttps://store.rockstargames.com/merchandise/buy-macca-and-friends-magnet-set",
+      "ts": 1796317264.848763
+    },
+    {
+      "body": "NIEUW IN DE ROCKSTAR STORE\n\nBlack And Pink Vice City Basketball\nRockstar Store\n\nhttps://store.rockstargames.com/merchandise/buy-black-and-pink-vice-city-basketball",
+      "ts": 1796317271.877339
+    },
+    {
+      "body": "NIEUW IN DE ROCKSTAR STORE\n\nDouble Sided Leonida Map And Cover Art Poster\nRockstar Store\n\nhttps://store.rockstargames.com/merchandise/buy-double-sided-leonida-map-and-cover-art-poster",
+      "ts": 1796317278.695453
+    },
+    {
+      "body": "NIEUW IN DE ROCKSTAR STORE\n\nVice Beach Tennis Set\nRockstar Store\n\nhttps://store.rockstargames.com/merchandise/buy-vice-beach-tennis-set",
+      "ts": 1796317285.519669
+    },
+    {
+      "body": "NIEUW IN DE ROCKSTAR STORE\n\nKeep Vice Nice Canvas Tote\nRockstar Store\n\nhttps://store.rockstargames.com/merchandise/buy-keep-vice-nice-canvas-tote",
+      "ts": 1796317292.3130581
+    },
+    {
+      "body": "NIEUW IN DE ROCKSTAR STORE\n\nVice City Narcos Mini Basketball Hoop\nRockstar Store\n\nhttps://store.rockstargames.com/merchandise/buy-vice-city-narcos-mini-basketball-hoop",
+      "ts": 1796317299.080566
+    },
+    {
+      "body": "NIEUW IN DE ROCKSTAR STORE\n\nMacca And Friends Mug\nRockstar Store\n\nhttps://store.rockstargames.com/merchandise/buy-macca-and-friends-mug",
+      "ts": 1796317305.8290691
     }
   ],
   "reviewed_outlets": [
@@ -147,6 +187,7 @@
     "store-gta-plus/terminate",
     "store-merchandise/buy-barcode-tee-black",
     "store-merchandise/buy-barcode-tee-white",
+    "store-merchandise/buy-black-and-pink-vice-city-basketball",
     "store-merchandise/buy-black-grand-theft-auto-vi-goodtime-state-tee",
     "store-merchandise/buy-black-grand-theft-auto-vi-logo-tee",
     "store-merchandise/buy-black-grand-theft-auto-vi-womens-cropped-baby-logo-tee",
@@ -167,6 +208,7 @@
     "store-merchandise/buy-chop-leash-and-collar-largemedium",
     "store-merchandise/buy-cnt-tee",
     "store-merchandise/buy-degenatron-tee",
+    "store-merchandise/buy-double-sided-leonida-map-and-cover-art-poster",
     "store-merchandise/buy-freds-pictures-tee",
     "store-merchandise/buy-grand-theft-auto-auto-iii-screenshot-tee",
     "store-merchandise/buy-grand-theft-auto-iv-black-angels-of-death-tee",
@@ -208,6 +250,7 @@
     "store-merchandise/buy-gtav-white-los-santos-tee",
     "store-merchandise/buy-i-heart-zombies-tee",
     "store-merchandise/buy-ifruit-mouse-pad",
+    "store-merchandise/buy-keep-vice-nice-canvas-tote",
     "store-merchandise/buy-knuckleduster-pocket-tee",
     "store-merchandise/buy-knuckleduster-tee",
     "store-merchandise/buy-la-noire-fingerprint-tee",
@@ -217,11 +260,14 @@
     "store-merchandise/buy-liberty-candle",
     "store-merchandise/buy-lifeinvader-mouse-pad",
     "store-merchandise/buy-linocut-rockstar-games-logo-keychain",
+    "store-merchandise/buy-local-legends-logos-enamel-pin-set",
     "store-merchandise/buy-loneliest-robot-greeting-card",
     "store-merchandise/buy-los-santos-est-1781-tee",
     "store-merchandise/buy-los-santos-san-andreas-tee",
     "store-merchandise/buy-los-santos-sheriff-trucker-cap",
     "store-merchandise/buy-love-fist-tour-tee",
+    "store-merchandise/buy-macca-and-friends-magnet-set",
+    "store-merchandise/buy-macca-and-friends-mug",
     "store-merchandise/buy-manhunt-screenshot-tee",
     "store-merchandise/buy-max-payne-3-bullet-tee",
     "store-merchandise/buy-max-payne-3-logo-tee",
@@ -306,7 +352,9 @@
     "store-merchandise/buy-the-ballad-of-gay-tony-tee-black",
     "store-merchandise/buy-the-ballad-of-gay-tony-tee-white",
     "store-merchandise/buy-undead-nightmare-tee",
+    "store-merchandise/buy-vice-beach-tennis-set",
     "store-merchandise/buy-vice-candle",
+    "store-merchandise/buy-vice-city-narcos-mini-basketball-hoop",
     "store-merchandise/buy-vintage-rockstar-logo-tee",
     "store-merchandise/buy-white-grand-theft-auto-vi-macca-the-gator-tee",
     "store-merchandise/buy-white-los-santos-lifeguard-tee",
