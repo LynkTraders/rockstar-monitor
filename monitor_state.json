@@ -80,7 +80,8 @@
     "vice beach manatee keychain",
     "grand theft auto vi winmau dartboard set",
     "vice city manatees plushie",
-    "vice city manatees snapback hat"
+    "vice city manatees snapback hat",
+    "shop new additions to the grand theft auto vi collection at the rockstar store"
   ],
   "bootstrapped": true,
   "delivery_failures": 0,
@@ -178,6 +179,14 @@
     {
       "body": "NIEUW IN DE ROCKSTAR STORE\n\nVice Beach Hoodie\nRockstar Store\n\nhttps://store.rockstargames.com/merchandise/buy-vice-beach-hoodie",
       "ts": 1796317685.4265752
+    },
+    {
+      "body": "GTA VI \u2014 OFFICIEEL VAN ROCKSTAR\n\nShop New Additions to the Grand Theft Auto VI Collection at the Rockstar Store\nTags: Grand Theft Auto VI\nRockstar Newswire \u00b7 December 3, 2026\n\nhttps://www.rockstargames.com/newswire/article/759127o57o8148/shop-new-additions-to-the-grand-theft-auto-vi-collection-at-the-rockst",
+      "ts": 1796318517.750004
+    },
+    {
+      "body": "ROCKSTAR OP X\n\n1 nieuwe post op X\nX / @RockstarGames\n\nhttps://x.com/RockstarGames",
+      "ts": 1796318524.5332742
     }
   ],
   "reviewed_outlets": [
@@ -206,6 +215,7 @@
     "newswire:4k1k9k1581aa43",
     "newswire:517572321a549a",
     "newswire:5175ak3855oa57",
+    "newswire:759127o57o8148",
     "newswire:75935kk3574223",
     "newswire:759875393o5253",
     "newswire:7599a881942544",
@@ -480,6 +490,6 @@
     "yt:e45e4cf185d737cb",
     "yt:eab10e90f93e17ae"
   ],
-  "x_media_count": 5734,
-  "x_tweet_count": 18506
+  "x_media_count": 5735,
+  "x_tweet_count": 18507
 }
