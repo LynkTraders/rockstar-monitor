@@ -81,7 +81,8 @@
     "grand theft auto vi winmau dartboard set",
     "vice city manatees plushie",
     "vice city manatees snapback hat",
-    "shop new additions to the grand theft auto vi collection at the rockstar store"
+    "shop new additions to the grand theft auto vi collection at the rockstar store",
+    "circoloco records presents vice city dreamin"
   ],
   "bootstrapped": true,
   "delivery_failures": 0,
@@ -183,6 +184,10 @@
     {
       "body": "ROCKSTAR OP X\n\n1 nieuwe post op X\nX / @RockstarGames\n\nhttps://x.com/RockstarGames",
       "ts": 1796318524.5332742
+    },
+    {
+      "body": "ROCKSTAR NIEUWS\n\nCircoLoco Records Presents Vice City Dreamin\u2019\nTags: CircoLoco Records\nRockstar Newswire \u00b7 December 4, 2026\n\nhttps://www.rockstargames.com/newswire/article/o3953831k8932o/circoloco-records-presents-vice-city-dreamin",
+      "ts": 1796396128.163424
     }
   ],
   "reviewed_outlets": [
@@ -232,6 +237,7 @@
     "newswire:k4ak9okk485712",
     "newswire:k4ao4417o525k5",
     "newswire:o3921k3734ok35",
+    "newswire:o3953831k8932o",
     "newswire:o3982oa93a23k4",
     "newswire:o3985a44ka4172",
     "newswire:o39o87a435a25a",
