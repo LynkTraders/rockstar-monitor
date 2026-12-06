@@ -87,12 +87,8 @@
   "bootstrapped": true,
   "delivery_failures": 0,
   "last_pending_warning": 1796557530.853504,
-  "pending_retry_at": 1796569105.888366,
+  "pending_retry_at": 1796569418.945879,
   "pending_whatsapp": [
-    {
-      "body": "ROCKSTAR OP X\n\n1 nieuwe post op X\nX / @RockstarGames\n\nhttps://x.com/RockstarGames",
-      "ts": 1796310192.66804
-    },
     {
       "body": "NIEUW IN DE ROCKSTAR STORE\n\nLocal Legends Logos Enamel Pin Set\nRockstar Store\n\nhttps://store.rockstargames.com/merchandise/buy-local-legends-logos-enamel-pin-set",
       "ts": 1796317257.912426
