@@ -87,6 +87,12 @@
   "bootstrapped": true,
   "delivery_failures": 0,
   "pending_retry_at": 1796655379.7408562,
+  "pending_whatsapp": [
+    {
+      "body": "ROCKSTAR OP X\n\n1 nieuwe post op X\nX / @RockstarGames\n\nhttps://x.com/RockstarGames",
+      "ts": 1796655566.8181188
+    }
+  ],
   "reviewed_outlets": [
     "Eurogamer",
     "GameSpot",
@@ -389,6 +395,6 @@
     "yt:e45e4cf185d737cb",
     "yt:eab10e90f93e17ae"
   ],
-  "x_media_count": 5735,
-  "x_tweet_count": 18511
+  "x_media_count": 5736,
+  "x_tweet_count": 18512
 }
